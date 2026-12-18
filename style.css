@@ -1,0 +1,29 @@
+* { box-sizing: border-box }
+body { margin: 0; background: #f7f8fc; color: #202540; font: 16px 'Segoe UI', sans-serif }
+header, section { display: flex; align-items: center; gap: 12px }
+header { background: white; padding: 18px 6%; font-size: 22px; font-weight: 700; border-bottom: 1px solid #dee2ef }
+svg { color: #5847de }
+small { margin-left: auto; color: #616784; font: 14px 'Segoe UI', sans-serif }
+main { width: 88%; max-width: 1400px; margin: 5vh auto }
+section { justify-content: space-between; flex-wrap: wrap; margin-bottom: 28px }
+h1 { margin: 0; font-size: clamp(28px, 4vw, 42px); letter-spacing: -1.5px }
+p { margin: 8px 0; color: #606782; overflow-wrap: anywhere }
+button, summary { cursor: pointer; font: inherit }
+#open { background: #5744d8; color: white; padding: 14px 23px; border: none; border-radius: 10px; font-weight: 600 }
+#open:hover { background: #4131b5 }
+article { display: grid; grid-template-columns: 28% 72%; background: white; border: 1px solid #dee2ef; border-radius: 16px; overflow: hidden }
+h2 { margin: 0; font-size: 15px; padding: 17px 20px; border-bottom: 1px solid #dee2ef; overflow: hidden; text-overflow: ellipsis; white-space: nowrap }
+aside { border-right: 1px solid #dee2ef }
+nav, pre { height: 56vh; overflow: auto; padding: 18px; margin: 0; font: 14px/1.7 Consolas, monospace }
+details details, details button { margin-left: 15px }
+summary, nav button { padding: 4px 8px; white-space: nowrap }
+nav button { display: block; color: inherit; background: transparent; border: none; border-radius: 5px }
+nav button:hover, .active { background: #ece9ff; color: #4935b9 }
+.viewer { background: #181c31; color: #e2e6ff }
+.viewer h2 { border-color: #343951 }
+pre { tab-size: 4 }
+@media (max-width: 720px) {
+  article { grid-template-columns: 100% }
+  nav { height: 22vh }
+  small { display: none }
+}
